@@ -1,0 +1,32 @@
+{
+ "repo": "4600-bucknell-gis-spatial-thinking-apis-for-agents-by-agentpopulation",
+ "title": "Bucknell GIS & Spatial Thinking (ArcGIS Online) API endpoints",
+ "kind": "service",
+ "snapshot": "2026-12",
+ "run": "December 2026 run",
+ "rows": 4693,
+ "unique_urls": 4693,
+ "services": 1,
+ "formats": {
+  "json": 4693
+ },
+ "categories": {
+  "Navigation & Geo/Maps": 4693
+ },
+ "tested_range": {
+  "min": "2026-12-17",
+  "max": "2026-12-26"
+ },
+ "selection_rule": "rows of one service, `Bucknell GIS & Spatial Thinking (ArcGIS Online)` (https://services2.arcgis.com/xsh7pVZv42relbEf); rows with test, draft or copy titles are left out",
+ "files": [
+  {
+   "name": "data/Bucknell_GIS_Spatial_Thinking_ArcGIS_Online_API_Endpoints_AgentPopulation_part01.csv.gz",
+   "rows": 4693
+  }
+ ],
+ "run_totals": {
+  "tested": 7881313,
+  "passed": 6412717,
+  "empty": 363870
+ }
+}
